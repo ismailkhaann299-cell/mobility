@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ismail Khan Mobility</title>
+  <style>
+    body{font-family:Arial,Helvetica,sans-serif;margin:0;background:#f4f6f8;color:#333}
+    header{background:#111;color:#fff;padding:20px;text-align:center}
+    nav{background:#222;padding:10px;text-align:center}
+    nav a{color:#fff;margin:0 15px;text-decoration:none;font-weight:bold}
+    .hero{padding:60px 20px;text-align:center;background:#e9eef3}
+    .hero h1{font-size:40px;margin-bottom:10px}
+    .container{max-width:1100px;margin:auto;padding:30px 20px}
+    .products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+    .card{background:#fff;padding:20px;border-radius:10px;box-shadow:0 4px 10px rgba(0,0,0,0.08);text-align:center}
+    .card img{width:100%;border-radius:8px}
+    footer{background:#111;color:#fff;text-align:center;padding:20px;margin-top:40px}
+    button{background:#111;color:#fff;border:none;padding:10px 18px;border-radius:6px;cursor:pointer}
+  </style>
+</head>
+<body>
+
+<header>
+  <h2>Ismail Khan Mobility</h2>
+  <p>Your Trusted Car Accessories Store</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#products">Products</a>
+  <a href="#about">About</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="home">
+  <h1>Premium Car Accessories</h1>
+  <p>Upgrade your ride with stylish and durable accessories.</p>
+  <button>Shop Now</button>
+</section>
+
+<div class="container" id="products">
+  <h2>Popular Accessories</h2>
+  <div class="products">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2" alt="Seat Covers">
+      <h3>Seat Covers</h3>
+      <p>Comfortable and stylish car seat covers.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1619767886558-efdc7b9e0473" alt="Car Mats">
+      <h3>Car Floor Mats</h3>
+      <p>Protect your car interior with durable mats.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1625047509168-a7026f36de04" alt="Phone Holder">
+      <h3>Phone Holder</h3>
+      <p>Secure mount for safe driving navigation.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1593941707882-a5bba53b1c53" alt="LED Lights">
+      <h3>LED Lights</h3>
+      <p>Bright and energy-efficient car lighting.</p>
+    </div>
+
+  </div>
+</div>
+
+<div class="container" id="about">
+  <h2>About Us</h2>
+  <p>Ismail Khan Mobility provides high-quality car accessories designed to improve comfort, safety, and style. Our goal is to help drivers upgrade their vehicles with reliable products at affordable prices.</p>
+</div>
+
+<div class="container" id="contact">
+  <h2>Contact</h2>
+  <p>Phone: +92 XXX XXX XXXX</p>
+  <p>Email: info@ismailkhanmobility.com</p>
+  <p>Location: Punjab, Pakistan</p>
+</div>
+
+<footer>
+  <p>© 2026 Ismail Khan Mobility. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
